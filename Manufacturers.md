@@ -11,6 +11,7 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |LEGA|Closed source legacy targets without a maintainer||
 |ACCT|Accton Technology Corporation|https://www.accton-iot.com/|
 |ACRO|ARCROBO Pte., Ltd|https://www.arcrobo.com.sg/|
+|ADYN|Asterodyn||
 |AEDR|AEDROX|https://www.aedrox.com/|
 |AERO|AeroCogito|https://www.aerocogito.com/|
 |AFNG|AlienFlight NG|https://www.alienflightng.com/|
